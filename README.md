@@ -5,6 +5,8 @@ A Open source Product by HipaLab (https://hipalab.com)
 <img width="402" height="402" alt="hipalab" src="https://github.com/user-attachments/assets/c9ed4e80-4632-459b-86ab-cd50f5447849" />
 
 
+
+
 **Turn any AI coding assistant into a Principal Solutions Architect for 100% client-side web apps.**
 
 Drop this folder into a project, open it in VS Code (or Cursor / Windsurf), and your AI chat will interview you, compare frameworks, write the PRD and ADRs, scaffold a clean static app, and audit it. No servers. No managed databases. No paid APIs. No vendor lock-in: it is plain Markdown that works with any model.
